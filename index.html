@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Kenya Education & Career Survey</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <form id="surveyForm">
+        <h2>
+          <i class="fas fa-graduation-cap"></i> Kenya Education & Career Survey
+        </h2>
+
+        <!-- STEP 1 -->
+        <div class="step active">
+          <h3>Personal Information</h3>
+
+          <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input type="text" id="name" placeholder="Full Name" required />
+          </div>
+
+          <div class="input-group">
+            <i class="fas fa-calendar"></i>
+            <input type="number" id="age" placeholder="Age" required />
+          </div>
+
+          <div class="input-group">
+            <i class="fas fa-phone"></i>
+            <input
+              type="text"
+              id="contact"
+              placeholder="Contact Info"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <i class="fas fa-map-marker-alt"></i>
+            <input
+              type="text"
+              id="location"
+              placeholder="County / Area"
+              required
+            />
+          </div>
+
+          <button type="button" onclick="nextStep()">Next</button>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step">
+          <h3>Survey Questions</h3>
+
+          <label>1. What is your highest level of education?</label>
+          <select id="education">
+            <option>Primary</option>
+            <option>Secondary</option>
+            <option>College</option>
+            <option>University</option>
+          </select>
+
+          <label
+            >2. Are there enough schools/training centers in your area?</label
+          >
+          <select id="schools">
+            <option>Yes</option>
+            <option>No</option>
+          </select>
+
+          <label>3. What career field are you interested in?</label>
+          <input type="text" id="career" />
+
+          <label>4. Do you have access to career guidance?</label>
+          <select id="guidance">
+            <option>Yes</option>
+            <option>No</option>
+          </select>
+
+          <label>5. What challenges do you face in accessing education?</label>
+          <textarea id="challenges"></textarea>
+
+          <label
+            >6. Would you be interested in online learning opportunities?</label
+          >
+          <select id="online">
+            <option>Yes</option>
+            <option>No</option>
+          </select>
+
+          <button type="button" onclick="prevStep()">Back</button>
+          <button type="submit">Submit</button>
+        </div>
+
+        <p id="message"></p>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
